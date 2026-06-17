@@ -1,0 +1,6 @@
+{
+  "name": "WBS Logística",
+  "description": "Reporte interactivo de la Estructura de Desglose de Trabajo (WBS) y Planificación para el Sistema de Seguimiento y Trazabilidad Logística.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
